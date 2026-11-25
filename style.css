@@ -135,7 +135,7 @@ th{
     border-left: 5px solid var(--cor-borda-dica);
     padding: 15px 18px;
     border-radius: 6px;
-
+    margin-top: 10px;
 }
 #contato{
     /* text-align: center;     centralizar o texto */
