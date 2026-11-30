@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
 /* CSS Reset usando o caracter coringa (*) */
 *{
     margin: 0;  /* Margem externa (da borda para fora)*/
@@ -23,7 +25,7 @@
 /* regra de formatação */
 
 body{
-    font-family: Arial, Helvetica, sans-serif; /* fonte do texto*/
+    font-family: "Merriweather"; /* fonte do texto*/
     background-color: var(--cor-fundo-página);
 }
 header{
@@ -34,7 +36,9 @@ header{
 }
 h1{
     font-size: 60px;             /* tamanho da letra */
-    
+    font-weight:600;
+     
+     
 }
 p{
     font-size: 18px;
@@ -81,6 +85,8 @@ section h2{
     border-bottom: 3px solid var(--cor-azul-escuro);
     margin-bottom: 20px;
     padding-bottom:8px;
+    font-family: "Righteous";
+
 }
 section p{
     margin-bottom: 15px;
