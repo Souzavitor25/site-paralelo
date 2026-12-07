@@ -7,6 +7,7 @@
 
      <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="style-avancado-paralelo.css">
+   
 </head>
 <body>
     <header class="topo-animado">
@@ -18,7 +19,7 @@
         <a href="#jogos">Jogos</a>
         <a href="#músicas">Músicas</a>
         <a href="#series">Séries/Animes</a>
-        
+         <a href="#atributos">Atributos</a>
     </nav>
     <main>
 
@@ -188,7 +189,36 @@
 
 
         </section>
+          <!-- ===================== 5. ATRIBUTOS ===================== -->
+        <section id="atributos" class="secao">
+            <h2>Troca de imagem</h2>
+
+            <div class="exemplo vitrine">
+                <img id="foto-bebida"
+                    src="https://images.unsplash.com/photo-1539970390759-3fa0ad014045?w=600&h=400&fit=crop"
+                    alt="Latte com coração desenhado na espuma">
+                <div class="vitrine-botoes">
+                    <!-- data-*: atributos personalizados que guardam informações para o JS -->
+                    <button type="button" class="btn btn-bebida ativo"
+                        data-foto="https://images.unsplash.com/photo-1539970390759-3fa0ad014045?w=600&h=400&fit=crop"
+                        data-descricao="Latte com coração desenhado na espuma">Latte</button>
+                    <button type="button" class="btn btn-bebida"
+                        data-foto="https://images.unsplash.com/photo-1531441802565-2948024f1b22?w=600&h=400&fit=crop"
+                        data-descricao="Flat white em xícara branca de cerâmica">Flat white</button>
+                    <button type="button" class="btn btn-bebida"
+                        data-foto="https://images.unsplash.com/photo-1758900450186-e829f72d25fb?w=600&h=400&fit=crop"
+                        data-descricao="Cappuccino acompanhado de biscotti">Cappuccino</button>
+                    <button type="button" class="btn btn-bebida"
+                        data-foto="https://images.unsplash.com/photo-1770486258263-99c7f2d834ea?w=600&h=400&fit=crop"
+                        data-descricao="Cafézinho">Cafézinho Básico</button>
+                </div>
+            </div>
+
+        </section>
     </main>
+ <!-- JavaScript no final do body: quando ele rodar, todo o HTML acima já existe -->
+    <script src="js/app.js"></script>
+
      <footer>
         <p>&copy; 2026 Vitor Alexandre - Créditos: XYZ</p>
     </footer>    

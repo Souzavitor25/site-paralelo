@@ -238,6 +238,72 @@ footer{
     margin-top: 10px;
 }
 
+/* ---------- 5. Vitrine (trocar imagem) ---------- */
+.vitrine {
+    text-align: center;
+}
+
+.vitrine img {
+    width: 100%;
+    max-width: 480px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: var(--raio);
+    display: block;
+    margin: 0 auto 14px;
+}
+
+.btn-bebida.ativo {
+    background-color: var(--cor-marrom-escuro);
+    box-shadow: 0 0 0 3px var(--cor-texto-creme);
+}
+
+/* ---------- 6. Copo de leite (style) ---------- */
+.leite {
+    text-align: center;
+}
+
+.leite label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.leite input[type="range"] {
+    width: 100%;
+    max-width: 320px;
+    accent-color: var(--cor-marrom-medio);
+}
+
+.copo {
+    position: relative;
+    width: 110px;
+    height: 150px;
+    margin: 18px auto 10px;
+    border: 4px solid var(--cor-marrom-escuro);
+    border-top: none;
+    border-radius: 0 0 22px 22px;
+    background-color: #5d3a1a;       /* o café */
+    overflow: hidden;
+}
+
+/* A altura desta camada é alterada pelo JavaScript (element.style.height) */
+.copo-leite {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 30%;
+    background-color: #f3e5d0;       /* a espuma de leite */
+    transition: height 0.2s;
+}
+
+.secao .nome-bebida {
+    font-family: var(--fonte-titulos);
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--cor-marrom-escuro);
+    margin-bottom: 0;
+}
 
 /* Regras para layout responsivo */
 /* media queries */
