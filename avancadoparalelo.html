@@ -215,9 +215,27 @@
             </div>
 
         </section>
+        <section id="pedido" class="secao">
+            <h2>Pedido online</h2>
+            <p>
+               Aqui algumas tarefas abaixo: 
+            </p>
+            <div class="exemplo">
+                <form id="form-pedido" class="form-pedido">
+                    <label for="item-pedido">Sua lista de tarefas:</label>
+                    <div class="form-linha">
+                        <input type="text" id="item-pedido" placeholder="Ex: Varrer" autocomplete="off">
+                        <button type="submit"><i class="bi bi-plus-lg"></i> Adicionar</button>
+                    </div>
+                </form>
+                <ul class="lista-pedido" id="lista-pedido"></ul>
+                <p class="total-pedido" id="total-pedido">Sua lista está vazia.</p>
+            </div>
+        </section>
+
     </main>
  <!-- JavaScript no final do body: quando ele rodar, todo o HTML acima já existe -->
-    <script src="js/app.js"></script>
+    <script src="app.js"></script>
 
      <footer>
         <p>&copy; 2026 Vitor Alexandre - Créditos: XYZ</p>
