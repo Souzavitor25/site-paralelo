@@ -51,7 +51,7 @@ function atualizarTotal(){
     if(quantidade >= 10){
       console.log("Deu certo!")
       campoItem.readOnly = true;
-      totalPedido.textContent = "Você chegou no limite de tarefas " + quantidade
+      totalPedido.textContent = "Você chegou no limite de tarefas " 
     }
 }
 
